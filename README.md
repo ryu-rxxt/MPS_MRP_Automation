@@ -13,10 +13,10 @@ This project automates the production planning process for 3 final products (A, 
 ```
 A (LT=1)                      B (LT=2)
 ├── D [2] (LT=1)              ├── E [2] (LT=1)
-│   └── E [1] (LT=1)         ├── H [1] (LT=1)
-│       └── F [3] (LT=1)     │   ├── F [2] (LT=1)
+│   └── E [1] (LT=1)          ├── H [1] (LT=1)
+│       └── F [3] (LT=1)      │   ├── F [2] (LT=1)
 ├── E [1] (LT=1)              │   └── I [2] (LT=1)
-│   └── G [1] (LT=1)         └── F [1] (LT=1)
+│   └── G [1] (LT=1)          └── F [1] (LT=1)
 └── F [3] (LT=1)
                               C (LT=2)
                               ├── G [3] (LT=1)
