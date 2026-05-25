@@ -2,11 +2,20 @@
 
 Python-based implementation of **Master Production Schedule (MPS)** and **Material Requirements Planning (MRP)** for a multi-level Bill of Materials (BOM) structure, with real-time order feasibility check and schedule update.
 
+## Course
+
+**Production Planning(IMEN333)** — Industrial & Management Engineering, Korea University
+| 이름 | 학번 | 역할 |
+|------|------|------|
+| 류근호 | 2021170814 | 알고리즘 고안 및 코드 구현 |
+| 이효준 | 2021170853 | PPT 작성 및 발표 |
+
 ---
 
 ## Overview
 
 This project automates the production planning process for 3 final products (A, B, C) and 7 sub-components (D, E, F, G, H, I, J) organized in a two-level BOM hierarchy. It supports both **Batch** and **Chasing** production strategies for MPS, and a **Chasing** strategy for MRP.
+
 
 ### BOM Structure
 
@@ -86,13 +95,3 @@ Python 3.8+
 | `mrp_P0(mrp_form, MPS, lead_time)` | MRP for final products (no parent) |
 | `mrp_P1(mrp_form, MRP_parent, use_qty, inv, lt, ...)` | MRP for components with one parent |
 | `mrp_P2(mrp_form, MRP_p1, MRP_p2, qty1, qty2, inv, lt, ...)` | MRP for components with two parents |
-
----
-
-## Course
-
-**Production Planning(IMEN333)** — Industrial & Management Engineering, Korea University
-| 이름 | 학번 | 역할 |
-|------|------|------|
-| 류근호 | 2021170814 | 알고리즘 고안 및 코드 구현 |
-| 이효준 | 2021170853 | PPT 작성 및 발표 |
