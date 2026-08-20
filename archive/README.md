@@ -1,19 +1,21 @@
-# 공개 보관본 안내
+# Public Archive Guide
 
-이 폴더는 기본 실행 버전과 과거 파일을 혼동하지 않도록 분리한 공개용 보관본입니다.
+**English** | [한국어](README.ko.md)
 
-## 파일 구분
+This directory separates public archive copies from the default runnable version to prevent files from different versions from being mixed.
 
-- `pre_relative_path/Final_Code_original_public.ipynb`: talkdrive 외부 노트북의 경로 수정 전 코드와 저장 출력을 보존한 사본입니다. 공개를 위해 개인 Windows 경로만 `[REDACTED]`로 바꿨습니다. 같은 시점의 입력값은 저장소 루트 `data/`와 같습니다.
-- `submission_2023/Final_Project_2023_public.zip`: 원래 `Final Project.zip` 안에 있던 2023 제출본의 공개용 사본입니다. 노트북의 개인 경로와 Excel 문서 메타데이터만 정리했습니다.
+## File Guide
 
-원본 바이너리는 저장소에 올리지 않고 로컬 `talkdrive.zip`에 보존했습니다. 아래 SHA-256은 공개용 정리 전 원본을 식별하기 위한 값입니다.
+- `pre_relative_path/Final_Code_original_public.ipynb`: preserves the code and stored output of the notebook kept outside the 2023 submission archive before its paths were changed. Only the personal Windows path was replaced with `[REDACTED]` for public release. The inputs from the same version are stored in the root-level `data/` directory.
+- `submission_2023/Final_Project_2023_public.zip`: public copy of the 2023 submission originally stored as `Final Project.zip`. Only personal notebook paths and Excel document metadata were cleaned.
 
-## 공개용 정리 전 원본 SHA-256
+The unmodified original binaries used for this release are not included in this repository and are retained in the local `talkdrive.zip` archive. The SHA-256 values below identify those original files before public cleanup.
 
-### talkdrive 외부 파일 세트
+## Original SHA-256 Values Before Public Cleanup
 
-| 파일 | SHA-256 |
+### File set outside the 2023 submission archive
+
+| File | SHA-256 |
 |---|---|
 | `Final Code.ipynb` | `f2837bbc182741f0303acf0c45a684a61e221a7509d5cf126be813154b2d375f` |
 | `data_input.xlsx` | `87872929158ba3c9f97d61a5048aea5a373e33ef8185f47400841315a6d9dc4b` |
@@ -22,9 +24,9 @@
 | `c_input.xlsx` | `61128748449abcf6debbfc487674efd4fe4c3a9bb9c80f32184372b783c0b97f` |
 | `mrp_input.xlsx` | `1a3ca859725b41674855e07fdceefc8cdc2da4ad0fa09d2698bb1990eb497f87` |
 
-### 2023 제출 파일 세트
+### 2023 submission file set
 
-| 파일 | SHA-256 |
+| File | SHA-256 |
 |---|---|
 | `Final Code.ipynb` | `1cfd2c2d13b9edb1240126e8e30fc4bea4ac6cb0462596d82863119b5347b625` |
 | `data_input.xlsx` | `dc7773ec9ac974ffa69f1585bd8a393f70582f14da889e03a2f8462252d432b5` |
@@ -33,11 +35,11 @@
 | `c_input.xlsx` | `61128748449abcf6debbfc487674efd4fe4c3a9bb9c80f32184372b783c0b97f` |
 | `mrp_input.xlsx` | `1a3ca859725b41674855e07fdceefc8cdc2da4ad0fa09d2698bb1990eb497f87` |
 
-## 확인된 버전 차이
+## Confirmed Version Differences
 
-- 외부 세트의 A/B/C Batch: `0/0/0`
-- 2023 제출본의 A/B/C Batch: `180/30/170`
-- 외부 노트북의 첫 추가 주문 예시: A, 2주차, 100개
-- 2023 제출 노트북의 첫 추가 주문 예시: A, 2주차, 150개
-- 외부 노트북의 추가 주문 재계산: lot size 인자 `0`
-- 2023 제출 노트북의 추가 주문 재계산: `info["Batch"]["A"]`
+- A/B/C Batch values in the external file set: `0/0/0`
+- A/B/C Batch values in the 2023 submission: `180/30/170`
+- First additional-order example in the external notebook: product A, week 2, 100 units
+- First additional-order example in the 2023 submission notebook: product A, week 2, 150 units
+- Additional-order recalculation in the external notebook: lot-size argument `0`
+- Additional-order recalculation in the 2023 submission notebook: `info["Batch"]["A"]`
